@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://livnlgnd.github.io/momentum-site/sitemap.xml
