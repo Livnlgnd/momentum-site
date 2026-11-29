@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Live demo — Momentum white-label community app</title>
+  <meta name="description" content="Click through a working demo of the Momentum member app: community feed, polls, comments, courses, events, RSVPs, points and leaderboards. No signup required." />
+  <meta name="theme-color" content="#0B0F1C" />
+  <link rel="canonical" href="https://livnlgnd.github.io/momentum-site/demo.html" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://livnlgnd.github.io/momentum-site/demo.html" />
+  <meta property="og:title" content="Try the Momentum member app — live demo" />
+  <meta property="og:description" content="A clickable demo of the white-label creator community app: feed, classroom, events, points and memberships." />
+  <meta property="og:image" content="https://livnlgnd.github.io/momentum-site/assets/product-mockup.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="demo.css" />
+</head>
+<body>
+  <a class="skip-link" href="#demo">Skip to demo</a>
+
+  <header class="site-nav" id="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Momentum home">
+        <img src="assets/mark.png" width="42" height="42" alt="" />
+        <span class="brand-word">momen<span>tum</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#experience">Member app</a>
+        <a href="index.html#admin">Admin</a>
+        <a href="index.html#white-label">White-label</a>
+        <a href="demo.html" aria-current="page">Live demo</a>
+        <a href="index.html#pricing">Pricing</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-small btn-primary" href="index.html#pricing">Get the source</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#experience">Member app</a>
+      <a href="index.html#admin">Admin studio</a>
+      <a href="index.html#white-label">White-label</a>
+      <a href="demo.html">Live demo</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a class="btn btn-primary" href="index.html#pricing">Get the source</a>
+    </div>
+  </header>
+
+  <main id="demo">
+    <section class="demo-hero">
+      <div class="container">
+        <nav class="demo-crumb" aria-label="Breadcrumb">
+          <a href="index.html">Momentum</a><span>/</span> Live demo
+        </nav>
+
+        <div class="demo-layout">
+          <div class="demo-copy">
+            <p class="eyebrow"><span class="live-dot"></span> Live interactive demo</p>
+            <h1>Try the member app. <br /><span class="accent-light">Right in your browser.</span></h1>
+            <p class="demo-lead">
+              This is <strong>the real product flow</strong>, rebuilt as a clickable demo — the same seed data,
+              screens and mechanics that ship in the Expo app. Vote in a poll, complete a lesson, RSVP to a live call
+              and watch points, levels and progress update.
+            </p>
+
+            <div class="demo-buttons">
+              <button class="demo-btn demo-btn-primary" type="button" data-demo-tour>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+                Play guided tour
+              </button>
+              <button class="demo-btn demo-btn-ghost" type="button" data-demo-reset>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 5v6h-6"/></svg>
+                Reset demo
+              </button>
+            </div>
+
+            <div class="demo-meta">
+              <span><strong>No signup</strong> required</span>
+              <span><strong>No install</strong> — runs in the browser</span>
+              <span><strong>10-step</strong> guided tour</span>
+            </div>
+          </div>
+
+          <div class="demo-panels">
+            <div class="demo-panel">
+              <div class="demo-panel-head">
+                <h2>White-label it, live</h2>
+                <span>brand.config.ts</span>
+              </div>
+              <p class="demo-hint">Pick a brand. In the real codebase this one config file drives the app, admin studio and API metadata.</p>
+              <div class="brand-picker" role="group" aria-label="Demo brand theme">
+                <button class="brand-option active" type="button" data-brand="momentum" aria-pressed="true">
+                  <span class="brand-swatch" style="background:linear-gradient(90deg,#6366f1,#a5b4fc)"></span>
+                  <b>Momentum</b>
+                  <small>Indigo</small>
+                </button>
+                <button class="brand-option" type="button" data-brand="ember" aria-pressed="false">
+                  <span class="brand-swatch" style="background:linear-gradient(90deg,#f97316,#facc15)"></span>
+                  <b>Ember</b>
+                  <small>Ember</small>
+                </button>
+                <button class="brand-option" type="button" data-brand="tide" aria-pressed="false">
+                  <span class="brand-swatch" style="background:linear-gradient(90deg,#0d9488,#22d3ee)"></span>
+                  <b>Tide</b>
+                  <small>Teal</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="demo-panel">
+              <div class="demo-panel-head">
+                <h2>What to try</h2>
+                <span>Tap or click</span>
+              </div>
+              <ul class="try-list">
+                <li>
+                  <button type="button" data-demo-try="poll">
+                    <span class="try-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+                    Vote in the community poll
+                    <span class="try-arrow" aria-hidden="true">→</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-demo-try="comments">
+                    <span class="try-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12a8 8 0 0 1-8 8H6l-3 2 1.2-4.2A8 8 0 1 1 21 12Z"/><path d="M8 10h8M8 14h5"/></svg></span>
+                    Read a launch breakdown thread
+                    <span class="try-arrow" aria-hidden="true">→</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-demo-try="lesson">
+                    <span class="try-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5V5.5Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 18.5"/></svg></span>
+                    Complete a lesson and level up
+                    <span class="try-arrow" aria-hidden="true">→</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-demo-try="rsvp">
+                    <span class="try-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></span>
+                    RSVP to the live Q&amp;A
+                    <span class="try-arrow" aria-hidden="true">→</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" data-demo-try="leaderboard">
+                    <span class="try-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4v2a4 4 0 0 0 4 4M17 6h3v2a4 4 0 0 1-4 4"/></svg></span>
+                    Check the leaderboard
+                    <span class="try-arrow" aria-hidden="true">→</span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="demo-stage">
+            <div class="demo-stage-inner">
+              <div class="demo-phone-wrap">
+                <div class="demo-phone-frame">
+                  <div class="demo-phone" id="demo-phone">
+                    <div class="app-status" aria-hidden="true">
+                      <span>9:41</span>
+                      <span class="notch"></span>
+                      <span class="status-right">
+                        <span class="signal"><i></i><i></i><i></i><i></i></span>
+                        <span>5G</span>
+                        <span class="battery"><i></i></span>
+                      </span>
+                    </div>
+
+                    <div class="app-body" id="app-body">
+                      <noscript>
+                        <div class="screen" style="padding-top:40px;text-align:center;color:#94a3b8">
+                          The interactive demo needs JavaScript. The full app is native — enable JS to click through the browser demo.
+                        </div>
+                      </noscript>
+                    </div>
+
+                    <button class="fab" id="demo-fab" type="button" data-action="compose" aria-label="Write a post">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+
+                    <div class="app-toast" id="app-toast" role="status" aria-live="polite">
+                      <span class="toast-icon">★</span>
+                      <span id="app-toast-text"></span>
+                    </div>
+
+                    <nav class="app-tabs" aria-label="App tabs">
+                      <button class="app-tab active" type="button" data-action="tab" data-tab="feed">
+                        <span data-tab-icon="chat"></span>Community
+                      </button>
+                      <button class="app-tab" type="button" data-action="tab" data-tab="classroom">
+                        <span data-tab-icon="play"></span>Classroom
+                      </button>
+                      <button class="app-tab" type="button" data-action="tab" data-tab="events">
+                        <span data-tab-icon="calendar"></span>Events
+                      </button>
+                      <button class="app-tab" type="button" data-action="tab" data-tab="leaderboard">
+                        <span data-tab-icon="trophy"></span>Leaders
+                      </button>
+                      <button class="app-tab" type="button" data-action="tab" data-tab="profile">
+                        <span data-tab-icon="user"></span>Profile
+                      </button>
+                    </nav>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tour-bar" id="tour-bar">
+                <span class="tour-step" id="tour-step">?</span>
+                <span class="tour-text">
+                  <strong id="tour-title">Try it yourself</strong>
+                  <span id="tour-text">Tap around the app, or replay the guided tour any time.</span>
+                </span>
+                <button class="tour-stop" id="tour-stop" type="button" aria-label="Stop the guided tour" hidden>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+                </button>
+              </div>
+
+              <p class="tour-hint">Demo account · nothing is saved · screenshots are from the same seed data</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo-map">
+      <div class="container">
+        <div class="demo-map-head">
+          <p class="kicker">Under the hood</p>
+          <h2>The demo is a cut of the real thing.</h2>
+          <p>Every interaction above exists in the shipped codebase. The browser demo mirrors the seeded Expo screens; the product adds native gestures, push notifications, offline caching and real billing.</p>
+        </div>
+
+        <div class="demo-map-grid">
+          <article class="demo-map-card">
+            <span class="dm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12a8 8 0 0 1-8 8H6l-3 2 1.2-4.2A8 8 0 1 1 21 12Z"/><path d="M8 10h8M8 14h5"/></svg></span>
+            <h3>Community &amp; moderation</h3>
+            <p>Spaces, rich posts, media, polls, nested comments, pinning and staff tools — backed by the Fastify API.</p>
+            <span>Feed · polls · comments · roles</span>
+          </article>
+          <article class="demo-map-card">
+            <span class="dm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z"/></svg></span>
+            <h3>Classroom &amp; progress</h3>
+            <p>Modules, lessons, YouTube/Vimeo/HLS video, downloadable resources and per-member completion tracking.</p>
+            <span>Courses · lessons · resources · gating</span>
+          </article>
+          <article class="demo-map-card">
+            <span class="dm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4v2a4 4 0 0 0 4 4M17 6h3v2a4 4 0 0 1-4 4"/></svg></span>
+            <h3>Gamification &amp; membership</h3>
+            <p>Points, nine levels, streaks, leaderboards, tier gating and mock payments that let buyers test the full paid flow.</p>
+            <span>Points · levels · tiers · Stripe</span>
+          </article>
+        </div>
+
+        <div class="demo-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          <span><strong>About this demo.</strong> It is a static, dependency-free recreation of the member app for the marketing site — so anyone can evaluate the product without a server, login or build step. The native app, admin studio and API are included in the source licence.</span>
+        </div>
+
+        <div class="demo-buttons" style="margin-top:34px">
+          <a class="demo-btn demo-btn-primary" href="index.html#pricing">Get the source code →</a>
+          <a class="demo-btn demo-btn-ghost" href="index.html#screenshots">View real screenshots</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/mark.png" width="38" height="38" alt="" />
+          <span class="brand-word">momen<span>tum</span></span>
+        </a>
+        <p>White-label community, courses, events and memberships.<br />Built to be yours.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Product</strong>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#experience">Member app</a>
+        <a href="index.html#admin">Admin studio</a>
+        <a href="index.html#white-label">White-label</a>
+      </div>
+      <div class="footer-links">
+        <strong>Buy</strong>
+        <a href="demo.html">Live demo</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#screenshots">Screenshots</a>
+        <a href="mailto:hello@momentum.example?subject=Momentum" data-contact-link>Contact</a>
+      </div>
+      <div class="footer-links">
+        <strong>Built with</strong>
+        <span>Expo · React Native</span>
+        <span>Next.js · Tailwind</span>
+        <span>Fastify · Prisma</span>
+        <span>PostgreSQL</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Momentum. All rights reserved.</span>
+      <span>White-label source code · iOS · Android · Web</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>
